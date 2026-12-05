@@ -1,7 +1,7 @@
-# FtShare · 金融 Agent 开放社区
+# FtShare · 金融数据开源社区
 
-**面向 AI Agent 的开放金融数据与知识社区，让每一个智能体都能接入可信、可核验的金融数据、特色因子与投研工作流。**  
-*Open community for AI-native financial data, knowledge, MCP, skills & research workflows around FtShare.*
+**面向 AI 时代的金融数据开源社区，让开发者与 AI Agent 都能便捷接入可信、可核验的金融数据、特色因子与投研工作流。**  
+*Open-source financial data community — AI-native financial data, knowledge, MCP, skills, SDK & research workflows around FtShare.*
 
 [FtShare / FtAi 官网](https://ftai.chat/) · [非凸科技官方开源 (@nonconvex-tech)](https://github.com/nonconvex-tech) · [联系邮箱](mailto:rust@ft.tech)
 
