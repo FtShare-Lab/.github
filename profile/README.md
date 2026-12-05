@@ -11,9 +11,9 @@
 
 | 接入方式 / Integration | 仓库 / Repository | 说明 / Description |
 | :--- | :--- | :--- |
-| **MCP Server** | **[FTShare-MCP](https://github.com/FtShare-Lab/FTShare-MCP)** | 标准 Model Context Protocol 金融数据服务，为各类 AI Agent 返回结构化、可核验的行情数据与特色因子。<br>*Standard MCP server delivering structured, verifiable financial data & FtShare factors to AI Agents.* |
-| **Agent Skills** | **[FTShare-skill](https://github.com/FtShare-Lab/FTShare-skill)** | 面向 FtAi Desktop、Claude Code、Codex、OpenClaw 等运行时的自然语言金融技能集。<br>*Financial data & market routing skills for FtAi Desktop, Claude Code, Codex, and OpenClaw.* |
-| **Python SDK** | **[FTShare-python-sdk](https://github.com/FtShare-Lab/FTShare-python-sdk)** | 基于 Python 与 Pandas 的金融基础数据、宏观指标及特色因子统一访问层。<br>*Python & pandas SDK for fundamental market data, macro indicators, and proprietary factors.* |
+| **MCP Server** | **[FtShare-MCP](https://github.com/FtShare-Lab/FtShare-MCP)** | 标准 Model Context Protocol 金融数据服务，为各类 AI Agent 返回结构化、可核验的行情数据与特色因子。<br>*Standard MCP server delivering structured, verifiable financial data & FtShare factors to AI Agents.* |
+| **Agent Skills** | **[FtShare-skill](https://github.com/FtShare-Lab/FtShare-skill)** | 面向 FtAi Desktop、Claude Code、Codex、OpenClaw 等运行时的自然语言金融技能集。<br>*Financial data & market routing skills for FtAi Desktop, Claude Code, Codex, and OpenClaw.* |
+| **Python SDK** | **[FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk)** | 基于 Python 与 Pandas 的金融基础数据、宏观指标及特色因子统一访问层。<br>*Python & pandas SDK for fundamental market data, macro indicators, and proprietary factors.* |
 
 ---
 
@@ -41,5 +41,5 @@
 ---
 
 > 由 **[非凸科技 (Nonconvex Tech)](https://github.com/nonconvex-tech)** 发起并支持。  
-> 了解公司正式开源产品（**[FtAi-Desktop](https://github.com/nonconvex-tech/FtAi-Desktop)**、**[ftlog](https://github.com/nonconvex-tech/ftlog)**），请访问 [@nonconvex-tech](https://github.com/nonconvex-tech)。  
+> 了解公司正式开源产品（**[FtAi-Desktop](https://github.com/nonconvex-tech/FtAi-Desktop)**、**[ACN](https://github.com/nonconvex-tech/agent-claim-network)**、**[ftlog](https://github.com/nonconvex-tech/ftlog)**），请访问 [@nonconvex-tech](https://github.com/nonconvex-tech)。  
 > *Initiated and supported by [@nonconvex-tech](https://github.com/nonconvex-tech).*
